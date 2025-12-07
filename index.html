@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="profile.png" type="image/png" >
+    <title >My Game</title>
+    <link rel="stylesheet" href="styles/9 rock-paper-scissors.css">
+    <link rel="icon" href="image/profile..png">
+</head>
+<body>
+    
+    
+        <h1>Rock Paper Scissor Game</h1>
+        <p style="font-size: larger;">Click the button to play the game</p>
+
+    <button onclick="
+    playerGame('rock');
+    " class="game-button" ><img src="image/rock-emoji.png" class="game-icon" ></button>
+
+    <button onclick="
+    playerGame('paper');
+    "class="game-button" ><img src="image/paper-emoji.png" class="game-icon" ></button>
+
+    <button onclick="
+      playerGame('scissor');
+      " class="game-button" ><img src="image/scissor-emoji.png" class="game-icon" ></button>
+
+<p class="p-result results "></p>
+
+<p class="p-moves"></p>
+
+<p class="js-score score "></p>
+
+
+<button onclick="
+  scores.wins = 0,
+  scores.looses = 0,
+  scores.ties = 0;
+
+  localStorage.removeItem('scores');
+
+  updateScore();
+
+" class="reset-score-btn" >Reset score</button>
+<button class="autoplay-score-btn" 
+
+onclick="autoPlay()">Auto play</button>
+
+    
+      
+      <script src="scripts/9 rock-paper-scissor.js"></script>
+</body>
+</html>
